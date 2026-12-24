@@ -1,0 +1,35 @@
+appId: com.hbl.scereenrecorder
+productName: HBL ScereenRecorder
+copyright: Copyright © 2026 HBL ScereenRecorder
+
+directories:
+  output: release
+  buildResources: public
+
+files:
+  - dist/**/*
+  - electron/**/*
+  - public/pwa-512x512.png
+  - package.json
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+  icon: public/pwa-512x512.png
+  artifactName: "${productName}-${version}-${arch}.${ext}"
+
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: HBL ScereenRecorder
+  artifactName: "HBL ScereenRecorder Setup ${version}.${ext}"
+
+portable:
+  artifactName: "HBL ScereenRecorder Portable ${version}.${ext}"

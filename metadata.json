@@ -1,0 +1,6 @@
+{
+  "name": "HBL ScereenRecorder",
+  "description": "Limitless professional 4K screen recorder with dual system and mic audio, noise cancellation, live drawing annotations, cursor click animations, and smooth auto-zoom.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
